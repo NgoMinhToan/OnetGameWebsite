@@ -2,4 +2,5 @@
 .github
 README.md
 compose.yaml
-tools
+dist
+dist-conf
