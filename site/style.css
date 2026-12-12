@@ -10,7 +10,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font-family:"Baloo 2",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px;overflow-x:hidden}
+body{margin:0;font-family:"Baloo 2",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans Thai","Noto Sans Devanagari","Noto Sans Bengali","Hiragino Sans","PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Malgun Gothic",sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:var(--red-d)}
 .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -26,7 +26,7 @@ a{color:var(--red-d)}
 .btn.sm{padding:7px 18px 9px;font-size:.98rem}
 .btn.sm::after{top:4px;height:4px;left:16px;right:16px}
 .btn small{display:block;font-weight:600;font-size:.72rem;line-height:1;opacity:.9}
-.btn .t{display:flex;flex-direction:column;line-height:1.05;text-align:left}
+.btn .t{display:flex;flex-direction:column;line-height:1.05;text-align:start}
 .btn svg{flex:none}
 
 /* ---------- Ribbon tiêu đề (giống app) ---------- */
@@ -47,7 +47,7 @@ a{color:var(--red-d)}
 .nav-in{display:flex;align-items:center;gap:18px;background:rgba(255,248,236,.92);backdrop-filter:blur(8px);border:var(--line);border-radius:999px;padding:8px 10px 8px 12px;box-shadow:0 5px 0 var(--ink)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.3rem}
 .brand img{width:44px;height:44px;filter:drop-shadow(0 2px 0 var(--ink))}
-.nav-links{display:flex;gap:4px;margin-left:auto}
+.nav-links{display:flex;gap:4px;margin-inline-start:auto}
 .nav-links a{color:var(--ink);text-decoration:none;font-weight:700;padding:6px 14px;border-radius:999px}
 .nav-links a:hover{background:var(--cream-2)}
 
@@ -86,7 +86,7 @@ section{padding:88px 0}
 .how{background:var(--cream)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .step{padding:26px 26px 30px;text-align:center}
-.num{position:absolute;top:-18px;left:-14px;width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;border:var(--line);display:grid;place-items:center;font-weight:800;font-size:1.25rem;box-shadow:0 3px 0 var(--ink);z-index:2}
+.num{position:absolute;top:-18px;inset-inline-start:-14px;width:44px;height:44px;border-radius:50%;background:var(--orange);color:#fff;border:var(--line);display:grid;place-items:center;font-weight:800;font-size:1.25rem;box-shadow:0 3px 0 var(--ink);z-index:2}
 .step h3{margin:12px 0 4px;font-size:1.3rem}
 .step p{margin:0;color:var(--ink-2)}
 .demo{position:relative;height:150px;display:flex;align-items:center;justify-content:center}
@@ -114,7 +114,7 @@ section{padding:88px 0}
 .mode.relax .ic{background:var(--orange)}
 .mode h3{margin:0 0 4px;font-size:1.45rem}
 .mode p{margin:0;color:var(--ink-2)}
-.mode ul{margin:10px 0 0;padding-left:20px;color:var(--ink-2)}
+.mode ul{margin:10px 0 0;padding-inline-start:20px;color:var(--ink-2)}
 
 /* Features */
 .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -142,7 +142,7 @@ footer{background:var(--ink);color:#d9cfe0;padding:28px 0 34px;font-size:.98rem}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center}
 footer a{color:#fff;text-decoration:none;font-weight:700}
 footer a:hover{text-decoration:underline}
-footer .copy{margin-left:auto;opacity:.8}
+footer .copy{margin-inline-start:auto;opacity:.8}
 
 /* ---------- Policy / doc pages ---------- */
 .page-bg{background:url(/img/ui/dong_co_ngang.webp) center top/100% auto no-repeat,var(--cream)}
@@ -190,6 +190,22 @@ footer .copy{margin-left:auto;opacity:.8}
   .floaty{width:56px;height:56px;padding:8px 8px 14px}
   .f1{left:-10px}.f2{right:-6px}
   .mode{flex-direction:column}
-  footer .copy{margin-left:0}
+  footer .copy{margin-inline-start:0}
   .ribbon{padding:6px 24px 10px}
 }
+
+/* ---------- Ngôn ngữ ---------- */
+.lang-sw{position:relative}
+.lang-sw summary{list-style:none;display:flex;align-items:center;gap:6px;cursor:pointer;font-weight:700;padding:6px 12px;border-radius:999px;border:3px solid var(--ink);background:#fff;box-shadow:0 3px 0 var(--ink);white-space:nowrap;max-width:200px}
+.lang-sw summary span{overflow:hidden;text-overflow:ellipsis}
+.lang-sw summary::-webkit-details-marker{display:none}
+.lang-sw[open] summary{background:var(--cream-2)}
+.lang-sw ul{position:absolute;top:calc(100% + 12px);inset-inline-end:0;z-index:60;margin:0;padding:10px;list-style:none;background:var(--cream);border:var(--line);border-radius:18px;box-shadow:0 6px 0 var(--ink);width:min(560px,calc(100vw - 40px));max-height:min(70vh,520px);overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:2px}
+.lang-sw li a{display:block;padding:6px 10px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
+.lang-sw li a:hover{background:var(--cream-2)}
+.lang-sw li a[aria-current]{background:var(--green);color:#fff}
+.doc .note{background:#fff3d6;border-radius:12px;padding:8px 14px;font-size:.95rem}
+[dir=rtl] .hero .device{transform:rotate(3deg)}
+body:not(.script-latin) .ribbon{text-shadow:none}
+body:not(.script-latin) h1,body:not(.script-latin) h2,body:not(.script-latin) h3{line-height:1.35}
+@media (max-width:640px){.nav-in .get{display:none}.lang-sw summary span{max-width:90px}}
