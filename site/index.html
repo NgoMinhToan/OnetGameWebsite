@@ -4,62 +4,178 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nối Thú – Game nối thú cổ điển cho Android</title>
-<meta name="description" content="Nối Thú: game nối hai ô thú giống nhau bằng đường gấp khúc tối đa 3 đoạn. Chơi offline, có chế độ Thư giãn, dành cho Android.">
+<meta name="description" content="Nối Thú: chạm hai ô thú giống nhau, nối bằng đường gấp khúc tối đa 3 đoạn. 72 con thú tự vẽ, chế độ Cổ điển và Thư giãn, chơi offline trên Android.">
+<meta name="theme-color" content="#5bc060">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Nối Thú – Game nối thú cổ điển">
-<meta property="og:description" content="Nối 2 ô thú giống nhau, tối đa 3 đoạn thẳng. Chơi offline, nhẹ nhàng, vui mắt.">
-<meta property="og:image" content="https://onetgame.minhtoan.dev/img/menu.webp">
+<meta property="og:description" content="Nối 2 ô thú giống nhau, tối đa 3 đoạn thẳng. 72 con thú, chơi offline, nhẹ nhàng mà gây nghiện.">
+<meta property="og:image" content="https://onetgame.minhtoan.dev/img/og.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://onetgame.minhtoan.dev/">
-<link rel="icon" href="/img/01_cat.png">
-<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/baloo2-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=3">
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <a class="brand" href="/"><img src="/img/01_cat.png" alt="">Nối Thú</a>
-    <nav><a href="#tinh-nang">Tính năng</a><a href="#hinh-anh">Hình ảnh</a><a href="/policy">Chính sách bảo mật</a></nav>
-  </header>
 
-  <main>
-    <div class="hero">
-      <div>
-        <h1>Nối Thú</h1>
-        <p class="lead">Game nối thú cổ điển: chạm hai ô cùng hình, nối bằng đường gấp khúc tối đa 3 đoạn thẳng. Dọn sạch bàn trước khi hết giờ!</p>
-        <div class="animals">
-          <img src="/img/01_cat.png" alt="Mèo"><img src="/img/05_panda.png" alt="Gấu trúc"><img src="/img/06_fox.png" alt="Cáo"><img src="/img/10_penguin.png" alt="Chim cánh cụt"><img src="/img/13_lion.png" alt="Sư tử"><img src="/img/23_whale.png" alt="Cá voi">
-        </div>
-        <div class="cta">
-          <span class="btn" aria-disabled="true">▶ Sắp có trên Google Play</span>
-          <a class="btn ghost" href="/policy">Chính sách bảo mật</a>
-        </div>
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/"><img src="/img/app_icon.webp" alt="" width="44" height="44">Nối Thú</a>
+    <nav class="nav-links" aria-label="Chính">
+      <a href="#cach-choi">Cách chơi</a><a href="#che-do">Chế độ</a><a href="#hinh-anh">Hình ảnh</a><a href="/policy">Chính sách</a>
+    </nav>
+    <a class="btn sm" href="#tai-game">Tải game</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1><img class="logo" src="/img/logo.webp" width="900" height="330" alt="Nối Thú"></h1>
+      <p class="tagline">Chạm hai ô thú giống nhau, nối bằng đường gấp khúc tối đa 3 đoạn. Dọn sạch bàn trước khi hết giờ!</p>
+      <div class="cta">
+        <a class="btn" href="#tai-game">
+          <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5Z" fill="#fff" stroke="#2d2433" stroke-width="2" stroke-linejoin="round"/></svg>
+          <span class="t"><small>Sắp có trên</small>Google Play</span>
+        </a>
+        <a class="btn cream" href="#cach-choi">Xem cách chơi</a>
       </div>
-      <div class="shot"><img src="/img/menu.webp" width="915" height="412" alt="Màn hình chính của Nối Thú"></div>
+      <div class="chips">
+        <span class="chip"><b>72</b> con thú tự vẽ</span>
+        <span class="chip"><img src="/img/animals/10_penguin.webp" alt="" width="22" height="22">Chơi offline</span>
+        <span class="chip"><img src="/img/animals/53_sloth.webp" alt="" width="22" height="22">Có chế độ Thư giãn</span>
+      </div>
     </div>
+    <div class="device-wrap" style="position:relative">
+      <div class="device"><img src="/img/choi.webp" width="800" height="360" alt="Màn chơi Nối Thú: bàn ô thú, điểm, đồng hồ, nút Gợi ý và Đảo"></div>
+      <span class="floaty f1"><img src="/img/animals/14_tiger.webp" alt=""></span>
+      <span class="floaty f2"><img src="/img/animals/05_panda.webp" alt=""></span>
+      <span class="floaty f3"><img src="/img/animals/23_whale.webp" alt=""></span>
+      <span class="floaty f4"><img src="/img/animals/29_bee.webp" alt=""></span>
+    </div>
+  </div>
+</section>
 
-    <section id="tinh-nang">
-      <h2>Tính năng</h2>
-      <div class="features">
-        <div class="card"><h3>🧩 Luật quen thuộc</h3><p>Nối 2 ô giống nhau, đường nối tối đa 3 đoạn thẳng, được đi vòng ra ngoài viền bàn.</p></div>
-        <div class="card"><h3>🌀 Ô biết trượt</h3><p>Nhiều màn có ô dồn lên, xuống, sang trái phải sau mỗi lần nối. Mỗi màn một kiểu.</p></div>
-        <div class="card"><h3>🍃 Chế độ Thư giãn</h3><p>Không tính giờ, chơi chậm rãi. Hoặc chọn Cổ điển để đua với đồng hồ.</p></div>
-        <div class="card"><h3>📴 Chơi offline</h3><p>Không cần mạng, không cần tài khoản. Tiến độ được lưu ngay trên máy.</p></div>
-        <div class="card"><h3>💡 Gợi ý và Đảo</h3><p>Bí thì dùng Gợi ý hoặc Đảo bàn. Có thể xem quảng cáo ngắn (tuỳ chọn) để nhận thêm lượt.</p></div>
-        <div class="card"><h3>🎨 Hình thú tự vẽ</h3><p>36 con thú dễ thương, nhiều kiểu ô và nền để đổi theo ý thích.</p></div>
-      </div>
-    </section>
-
-    <section id="hinh-anh">
-      <h2>Hình ảnh</h2>
-      <div class="gallery">
-        <div class="shot"><img src="/img/choi.webp" width="915" height="352" alt="Đang chơi một màn" loading="lazy"></div>
-        <div class="shot"><img src="/img/cach-choi.webp" width="915" height="412" alt="Màn hình hướng dẫn cách chơi" loading="lazy"></div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <a href="/policy">Chính sách bảo mật</a><a href="mailto:mtoan2610@gmail.com">Liên hệ</a>
-    <div>© 2026 Minh Toàn · minhtoan.dev</div>
-  </footer>
+<div class="parade" aria-hidden="true">
+  <div class="track"><span class="tile"><img src="/img/animals/01_cat.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/02_dog.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/03_rabbit.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/04_bear.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/05_panda.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/06_fox.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/07_pig.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/08_frog.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/09_chick.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/10_penguin.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/11_owl.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/12_koala.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/13_lion.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/14_tiger.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/15_monkey.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/16_elephant.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/17_mouse.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/18_cow.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/19_sheep.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/20_raccoon.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/21_hedgehog.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/22_duck.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/23_whale.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/24_octopus.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/25_crab.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/26_fish.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/27_turtle.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/28_ladybug.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/29_bee.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/30_butterfly.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/31_snail.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/32_deer.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/33_giraffe.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/34_zebra.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/35_bat.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/36_hippo.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/01_cat.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/02_dog.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/03_rabbit.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/04_bear.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/05_panda.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/06_fox.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/07_pig.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/08_frog.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/09_chick.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/10_penguin.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/11_owl.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/12_koala.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/13_lion.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/14_tiger.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/15_monkey.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/16_elephant.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/17_mouse.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/18_cow.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/19_sheep.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/20_raccoon.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/21_hedgehog.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/22_duck.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/23_whale.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/24_octopus.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/25_crab.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/26_fish.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/27_turtle.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/28_ladybug.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/29_bee.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/30_butterfly.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/31_snail.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/32_deer.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/33_giraffe.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/34_zebra.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/35_bat.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/36_hippo.webp" alt="" loading="lazy" width="54" height="54"></span></div>
+  <div class="track rev"><span class="tile"><img src="/img/animals/37_rooster.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/38_parrot.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/39_flamingo.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/40_toucan.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/41_seal.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/42_dolphin.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/43_shark.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/44_jellyfish.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/45_starfish.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/46_seahorse.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/47_crocodile.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/48_snake.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/49_chameleon.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/50_squirrel.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/51_beaver.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/52_otter.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/53_sloth.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/54_kangaroo.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/55_camel.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/56_horse.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/57_goat.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/58_buffalo.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/59_rhino.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/60_gorilla.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/61_polarbear.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/62_wolf.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/63_leopard.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/64_redpanda.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/65_tabby.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/66_dragonfly.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/67_ant.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/68_caterpillar.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/69_puffer.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/70_swan.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/71_eagle.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/72_shrimp.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/37_rooster.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/38_parrot.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/39_flamingo.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/40_toucan.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/41_seal.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/42_dolphin.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/43_shark.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/44_jellyfish.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/45_starfish.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/46_seahorse.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/47_crocodile.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/48_snake.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/49_chameleon.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/50_squirrel.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/51_beaver.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/52_otter.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/53_sloth.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/54_kangaroo.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/55_camel.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/56_horse.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/57_goat.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/58_buffalo.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/59_rhino.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/60_gorilla.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/61_polarbear.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/62_wolf.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/63_leopard.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/64_redpanda.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/65_tabby.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/66_dragonfly.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/67_ant.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/68_caterpillar.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/69_puffer.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/70_swan.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/71_eagle.webp" alt="" loading="lazy" width="54" height="54"></span><span class="tile"><img src="/img/animals/72_shrimp.webp" alt="" loading="lazy" width="54" height="54"></span></div>
 </div>
+
+<section class="how" id="cach-choi">
+  <div class="wrap">
+    <div class="center"><h2 class="ribbon"><i></i>Cách chơi</h2></div>
+    <div class="steps">
+      <article class="panel step">
+        <span class="num">1</span>
+        <div class="demo"><div style="position:relative;width:252px;height:130px">
+          <span class="tile gone" style="position:absolute;left:4px;top:58px;width:58px;height:58px;padding:8px 8px 13px"><img src="/img/animals/06_fox.webp" alt=""></span>
+          <span class="tile" style="position:absolute;left:66px;top:58px;width:58px;height:58px;padding:8px 8px 13px"><img src="/img/animals/05_panda.webp" alt=""></span>
+          <span class="tile" style="position:absolute;left:128px;top:58px;width:58px;height:58px;padding:8px 8px 13px"><img src="/img/animals/23_whale.webp" alt=""></span>
+          <span class="tile gone" style="position:absolute;left:190px;top:58px;width:58px;height:58px;padding:8px 8px 13px"><img src="/img/animals/06_fox.webp" alt=""></span>
+          <svg class="path" viewBox="0 0 252 130"><path class="glow" d="M33 84 V24 H219 V84"/><path class="core" d="M33 84 V24 H219 V84"/></svg>
+        </div></div>
+        <h3>Nối 2 ô giống nhau</h3>
+        <p>Chạm hai ô cùng hình. Đường nối được đi vòng ra ngoài viền bàn.</p>
+      </article>
+      <article class="panel step">
+        <span class="num">2</span>
+        <div class="demo"><div style="position:relative;width:236px;height:150px">
+          <span class="tile gone" style="position:absolute;left:8px;top:0;width:52px;height:52px;padding:7px 7px 12px"><img src="/img/animals/01_cat.webp" alt=""></span>
+          <span class="tile" style="position:absolute;left:64px;top:0;width:52px;height:52px;padding:7px 7px 12px"><img src="/img/animals/13_lion.webp" alt=""></span>
+          <span class="tile" style="position:absolute;left:120px;top:0;width:52px;height:52px;padding:7px 7px 12px"><img src="/img/animals/09_chick.webp" alt=""></span>
+          <span class="tile" style="position:absolute;left:8px;top:98px;width:52px;height:52px;padding:7px 7px 12px"><img src="/img/animals/08_frog.webp" alt=""></span>
+          <span class="tile" style="position:absolute;left:64px;top:98px;width:52px;height:52px;padding:7px 7px 12px"><img src="/img/animals/12_koala.webp" alt=""></span>
+          <span class="tile gone" style="position:absolute;left:176px;top:98px;width:52px;height:52px;padding:7px 7px 12px"><img src="/img/animals/01_cat.webp" alt=""></span>
+          <svg class="path" viewBox="0 0 236 150"><path class="glow" d="M34 24 V74 H202 V122"/><path class="core" d="M34 24 V74 H202 V122"/></svg>
+        </div></div>
+        <h3>Tối đa 3 đoạn thẳng</h3>
+        <p>Đường nối gấp khúc nhiều nhất 2 lần và không được đi xuyên qua ô khác.</p>
+      </article>
+      <article class="panel step">
+        <span class="num">3</span>
+        <div class="demo"><div class="stars">
+          <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z" fill="#ffc93c" stroke="#2d2433" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <svg class="star big" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z" fill="#ffc93c" stroke="#2d2433" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z" fill="#ffc93c" stroke="#2d2433" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </div></div>
+        <h3>Dọn sạch bàn</h3>
+        <p>Nối hết các cặp trước khi đồng hồ chạy về 0. Nhanh tay để được thưởng điểm và 3 sao.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="modes" id="che-do">
+  <div class="wrap">
+    <div class="center"><h2 class="ribbon"><i></i>Hai cách chơi</h2></div>
+    <div class="mode-grid">
+      <article class="panel mode classic">
+        <span class="ic"><svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="#fff" stroke="#2d2433" stroke-width="2.2"/><path d="M12 9v4l2.5 2" stroke="#2d2433" stroke-width="2.2" stroke-linecap="round" fill="none"/><path d="M9 2.5h6" stroke="#2d2433" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+        <div><h3>Cổ điển</h3><p>Đua với đồng hồ qua từng màn. Mỗi màn một kiểu: ô đứng yên, dồn lên, dồn xuống, dạt sang hai bên…</p>
+          <ul><li>Mở khoá màn mới, gom đủ 3 sao</li><li>Phá kỷ lục điểm của chính mình</li></ul></div>
+      </article>
+      <article class="panel mode relax">
+        <span class="ic"><svg width="40" height="40" viewBox="0 0 96 96" aria-hidden="true"><g fill="#fff" stroke="#2d2433" stroke-width="6" stroke-linejoin="round"><ellipse cx="48" cy="62" rx="22" ry="18"/><ellipse cx="22" cy="38" rx="9" ry="11"/><ellipse cx="38" cy="22" rx="9" ry="11"/><ellipse cx="58" cy="22" rx="9" ry="11"/><ellipse cx="74" cy="38" rx="9" ry="11"/></g></svg></span>
+        <div><h3>Thư giãn</h3><p>Không tính giờ, không áp lực. Thong thả ngắm thú và nối từng cặp theo nhịp của bạn.</p>
+          <ul><li>Hợp để chơi trước khi ngủ</li><li>Vẫn có Gợi ý và Đảo khi bí</li></ul></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="tinh-nang">
+  <div class="wrap">
+    <div class="center"><h2 class="ribbon"><i></i>Có gì vui?</h2></div>
+    <div class="feat-grid">
+      <article class="panel feat"><span class="tile"><img src="/img/animals/11_owl.webp" alt=""></span><div><h3>Gợi ý và Đảo</h3><p>Bí thì xin Gợi ý hoặc Đảo lại bàn. Hết lượt có thể xem quảng cáo ngắn (tuỳ chọn) để nhận thêm.</p></div></article>
+      <article class="panel feat"><span class="tile"><img src="/img/animals/24_octopus.webp" alt=""></span><div><h3>Ô biết trượt</h3><p>Nhiều màn có ô dồn theo một hướng sau mỗi lần nối, buộc bạn tính trước vài nước.</p></div></article>
+      <article class="panel feat"><span class="tile"><img src="/img/animals/53_sloth.webp" alt=""></span><div><h3>Lưu ván dở</h3><p>Thoát ra lúc nào cũng được, lần sau bấm Chơi tiếp là quay lại đúng màn đang chơi.</p></div></article>
+      <article class="panel feat"><span class="tile"><img src="/img/animals/30_butterfly.webp" alt=""></span><div><h3>Đổi giao diện</h3><p>Nhiều kiểu ô (Kem sữa, Gỗ sáng, Bạc hà) và nền (Đồng cỏ, Rừng đêm, Bàn gỗ).</p></div></article>
+      <article class="panel feat"><span class="tile"><img src="/img/animals/38_parrot.webp" alt=""></span><div><h3>Nhạc và hiệu ứng</h3><p>Nhạc nền nhẹ nhàng, tiếng nối vui tai và rung nhẹ khi nối trúng. Tắt được hết.</p></div></article>
+      <article class="panel feat"><span class="tile"><img src="/img/animals/10_penguin.webp" alt=""></span><div><h3>Không cần mạng</h3><p>Không tài khoản, không đăng nhập. Tiến độ lưu ngay trên máy của bạn.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-sec" id="hinh-anh">
+  <div class="wrap">
+    <div class="center"><h2 class="ribbon"><i></i>Hình ảnh</h2></div>
+    <div class="gallery" tabindex="0" aria-label="Ảnh chụp màn hình, kéo ngang để xem thêm">
+      <figure><div class="device"><img src="/img/menu.webp" width="915" height="412" loading="lazy" alt="Màn hình chính với nút Chơi tiếp, Cổ điển, Thư giãn"></div><figcaption>Màn hình chính</figcaption></figure>
+      <figure><div class="device"><img src="/img/choi.webp" width="800" height="360" loading="lazy" alt="Đang chơi một màn"></div><figcaption>Đang chơi</figcaption></figure>
+      <figure><div class="device"><img src="/img/chon-man.webp" width="915" height="412" loading="lazy" alt="Danh sách màn chơi với sao và điểm cao"></div><figcaption>Chọn màn</figcaption></figure>
+      <figure><div class="device"><img src="/img/qua-man.webp" width="915" height="412" loading="lazy" alt="Bảng qua màn với 3 sao và điểm"></div><figcaption>Qua màn!</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="tai-game">
+  <div class="wrap">
+    <img class="app-ic" src="/img/app_icon.webp" width="128" height="128" alt="Biểu tượng Nối Thú">
+    <h2>Sắp có trên Google Play</h2>
+    <p>Nối Thú đang chạy thử và sẽ sớm lên Google Play cho Android. Bản iOS sẽ đến sau.</p>
+    <div class="cta">
+      <span class="btn orange" aria-disabled="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5Z" fill="#fff" stroke="#2d2433" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span class="t"><small>Sắp ra mắt</small>Google Play</span>
+      </span>
+      <a class="btn cream" href="mailto:mtoan2610@gmail.com?subject=N%E1%BB%91i%20Th%C3%BA">Góp ý cho game</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="/policy">Chính sách bảo mật</a>
+    <a href="mailto:mtoan2610@gmail.com">Liên hệ</a>
+    <span class="copy">© 2026 Minh Toàn · minhtoan.dev</span>
+  </div>
+</footer>
 </body>
 </html>
