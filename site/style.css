@@ -46,7 +46,7 @@ a{color:var(--red-d)}
 .nav{position:sticky;top:12px;z-index:50;margin:12px auto 0;max-width:1160px;padding:0 22px}
 .nav-in{display:flex;align-items:center;gap:18px;background:rgba(255,248,236,.92);backdrop-filter:blur(8px);border:var(--line);border-radius:999px;padding:8px 10px 8px 12px;box-shadow:0 5px 0 var(--ink)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.3rem}
-.brand img{width:42px;height:42px;border-radius:12px;border:3px solid var(--ink)}
+.brand img{width:44px;height:44px;filter:drop-shadow(0 2px 0 var(--ink))}
 .nav-links{display:flex;gap:4px;margin-left:auto}
 .nav-links a{color:var(--ink);text-decoration:none;font-weight:700;padding:6px 14px;border-radius:999px}
 .nav-links a:hover{background:var(--cream-2)}
@@ -133,7 +133,7 @@ section{padding:88px 0}
 
 /* CTA */
 .final{background:url(/img/ui/rung_ngang.webp) center/cover no-repeat,var(--forest);color:#fff;text-align:center;border-top:var(--line);position:relative}
-.final .app-ic{width:116px;height:116px;margin:0 auto 18px;border-radius:30px;border:var(--line);box-shadow:0 6px 0 var(--ink)}
+.final .app-ic{width:128px;height:128px;margin:0 auto 18px;filter:drop-shadow(0 6px 0 var(--ink))}
 .final h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:0 0 6px;line-height:1.15;text-shadow:0 3px 0 rgba(0,0,0,.35)}
 .final p{margin:0 auto 26px;max-width:520px;opacity:.92;font-size:1.1rem}
 .final .cta{justify-content:center}
