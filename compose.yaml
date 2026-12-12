@@ -1,0 +1,21 @@
+name: onetgame-website
+services:
+  onetgame-website:
+    build: .
+    image: onetgame-website:local
+    container_name: onetgame-website
+    cpu_shares: 10
+    deploy:
+      resources:
+        limits:
+          memory: "134217728"
+    networks:
+      - nginxproxymanager
+    ports:
+      - "3132:80"
+    restart: unless-stopped
+
+networks:
+  nginxproxymanager:
+    name: nginxproxymanager
+    external: true
