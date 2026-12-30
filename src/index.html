@@ -32,7 +32,7 @@
       <a href="#cach-choi">{{nav_how}}</a><a href="#che-do">{{nav_modes}}</a><a href="#hinh-anh">{{nav_shots}}</a><a href="/{{lang}}/policy">{{nav_policy}}</a>
     </nav>
     {{switcher}}
-    <a class="btn sm get" href="#tai-game">{{nav_get}}</a>
+    <a class="btn sm get" href="{{play_url}}">{{nav_get}}</a>
   </div>
 </header>
 
@@ -43,9 +43,9 @@
       <h1><img class="logo" src="/img/logo.webp" width="900" height="330" alt="Nối Thú"></h1>
       <p class="tagline">{{tagline}}</p>
       <div class="cta">
-        <a class="btn" href="#tai-game">
+        <a class="btn" href="{{play_url}}">
           <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5Z" fill="#fff" stroke="#2d2433" stroke-width="2" stroke-linejoin="round"/></svg>
-          <span class="t"><small>{{soon_on}}</small>Google Play</span>
+          <span class="t"><small>{{nav_get}}</small>Google Play</span>
         </a>
         <a class="btn cream" href="#cach-choi">{{see_how}}</a>
       </div>
@@ -164,10 +164,10 @@
     <h2>{{cta_title}}</h2>
     <p>{{cta_p}}</p>
     <div class="cta">
-      <span class="btn orange" aria-disabled="true">
+      <a class="btn orange" href="{{play_url}}">
         <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5Z" fill="#fff" stroke="#2d2433" stroke-width="2" stroke-linejoin="round"/></svg>
-        <span class="t"><small>{{coming_soon}}</small>Google Play</span>
-      </span>
+        <span class="t"><small>{{nav_get}}</small>Google Play</span>
+      </a>
       <a class="btn cream" href="mailto:mtoan2610@gmail.com?subject=N%E1%BB%91i%20Th%C3%BA">{{feedback}}</a>
     </div>
   </div>

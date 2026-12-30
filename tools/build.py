@@ -20,6 +20,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC, SITE, DIST = ROOT / "src", ROOT / "site", ROOT / "dist"
 BASE = "https://onetgame.minhtoan.dev"
+PLAY_URL = "https://play.google.com/store/apps/details?id=dev.minhtoan.onetgame"
 CSS_V = "4"
 
 # code (trong URL), tên bản địa, html lang, hướng chữ, og:locale, nhóm chữ
@@ -225,7 +226,8 @@ def main():
         # Trang chủ
         vals = {**{k: v for k, v in t.items() if not k.startswith("p_")}, **common,
                 "switcher": switcher(code, "index", t["lang_label"]),
-                "hreflang": hreflang("index"), "og_locale": ogl, "ROW1": row1, "ROW2": row2}
+                "hreflang": hreflang("index"), "og_locale": ogl, "ROW1": row1, "ROW2": row2,
+                "play_url": PLAY_URL}
         out = DIST / code
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(fill(index_tpl, vals), encoding="utf-8")
